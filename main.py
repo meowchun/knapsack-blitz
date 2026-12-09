@@ -151,6 +151,7 @@ def frontier(items, cap):
 
 def main():
     names = os.listdir("/input")
+  assert names, "one input file is required in /input"
     name = names[0]
     with open(os.path.join("/input", name), "rb") as f:
         data = f.read()
